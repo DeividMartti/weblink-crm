@@ -59,6 +59,7 @@
   }
 
   function showGate(stage, message = '') {
+    document.documentElement.classList.remove('auth-loading');
     document.querySelectorAll('.sidebar,.main,#lead-dialog,#confirm-dialog').forEach(element => { element.inert = true; });
     const gate = $('#auth-gate');
     const configForm = $('#supabase-config-form');
@@ -88,6 +89,7 @@
   }
 
   function showApp() {
+    document.documentElement.classList.remove('auth-loading');
     $('#auth-gate').hidden = true;
     $('#auth-signout').hidden = false;
     document.querySelectorAll('.sidebar,.main,#lead-dialog,#confirm-dialog').forEach(element => { element.inert = false; });

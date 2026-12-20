@@ -337,3 +337,4 @@ dialog::backdrop{background:#030712B8;backdrop-filter:blur(7px)}
 @media(max-width:540px){.sidebar{overflow-x:auto;overflow-y:hidden}.sidebar nav button .nav-text{display:none}}
 .sidebar-collapsed .sidebar nav button .nav-text,.sidebar-collapsed .sidebar-bottom button .nav-text{display:none}
 @media(max-width:540px){.sidebar nav button,.sidebar nav button.active{height:58px;min-height:58px}}
+html.auth-loading .auth-gate,html.auth-loading .sidebar,html.auth-loading .main{visibility:hidden}
