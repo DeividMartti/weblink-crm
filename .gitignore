@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+supabase-config.js
+backup-source-before-visual-refactor-2026-12-06/
+backup-pre-crm-20261206-121235/
+crm-*.png
+backup-json/*.json
+backup-json/*.sql
+dados-iniciais.js
+
