@@ -12,6 +12,15 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <section id="boot-splash" class="boot-splash" aria-live="polite">
+    <div class="boot-splash-card">
+      <img src="assets/weblink-logo.png" alt="Weblink Studio" class="boot-splash-logo">
+      <p class="boot-splash-kicker">WEBLINK STUDIO</p>
+      <h1>Bem-vindo ao seu CRM</h1>
+      <div class="boot-loader" aria-label="Carregando"><i></i><i></i><i></i></div>
+      <p class="boot-splash-status">Preparando seu painel...</p>
+    </div>
+  </section>
   <aside class="sidebar" id="sidebar" inert>
     <div class="brand-row">
       <a class="brand" href="#overview" aria-label="Weblink Studio, visão geral">
@@ -138,7 +147,7 @@
   </section>
   <div id="toast" role="status" aria-live="polite"></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="supabase-sync.js?v=20261220-1"></script>
+  <script src="supabase-sync.js?v=20261220-2"></script>
   <script src="app.js?v=20261206-3"></script>
 </body>
 </html>
